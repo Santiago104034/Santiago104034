@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Santiago Ferrer
 
-<!--
-**Santiago104034/Santiago104034** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Systems Engineering student at ITESO in Guadalajara, Mexico. I'm interested in product management, software development and AI. I enjoy understanding what people need, turning ideas into features and working with teams to build useful products.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Fan ID](https://github.com/Santiago104034/fan-id-product-case-study) — I led an eight-person team and worked on user research, product features, prototyping and feasibility.
+- [InterLink](https://github.com/Santiago104034/Proyecto_Full_Stack) — A web application that helps university students find and collaborate on projects.
+- [Social Network in C](https://github.com/Santiago104034/Hospital-project) — A command-line project for managing users and their connections.
+
+## What I'm working on
+
+- Product discovery, product strategy and team coordination.
+- AI projects using embeddings, semantic search and RAG.
+- Cloud computing and database architecture.
+- Learning more about product roadmaps, prioritization and Agile delivery.
+
+## Technical background
+
+C, Python, JavaScript, Git, databases and AWS fundamentals.
+
+Languages: Spanish (native), English (full professional proficiency), French (intermediate).
